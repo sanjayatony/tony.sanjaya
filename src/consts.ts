@@ -1,5 +1,7 @@
-// Place any global data in this file.
-// You can import this data from anywhere in your site by using the `import` keyword.
+export const SITE_TITLE = 'Tony Sanjaya';
+export const SITE_DESCRIPTION = 'Software engineer.';
 
-export const SITE_TITLE = 'Astro Blog';
-export const SITE_DESCRIPTION = 'Welcome to my website!';
+export const GITHUB_URL = 'https://github.com/yourusername';
+export const LINKEDIN_URL = 'https://linkedin.com/in/yourusername';
+export const X_URL = 'https://x.com/yourusername';
+export const EMAIL = 'mailto:tony.sanjaya@thrivecart.com';
