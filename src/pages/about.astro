@@ -1,6 +1,8 @@
 ---
 import BaseHead from '@/components/BaseHead.astro';
 import { SITE_TITLE } from '@/consts';
+
+const stack = ['astro', 'laravel', 'wordpress', 'tailwind', 'react', 'php'];
 ---
 
 <!doctype html>
@@ -18,7 +20,18 @@ import { SITE_TITLE } from '@/consts';
 			<h1 class="text-2xl text-tn-fg mb-10" style="font-family: var(--font-heading)">about</h1>
 			<div class="prose">
 				<p>Web developer from Indonesia with over 10 years of experience building websites and digital products. I’ve been working remotely since 2015, focusing on WordPress, Astro, Laravel, and modern front-end development. I enjoy creating fast, scalable, and user-friendly experiences, and I love adapting to new technologies and challenges along the way.</p>
-        <p>And, I love coding.</p>
+				<p>And, I love coding.</p>
+			</div>
+
+			<div class="mt-12">
+				<p class="text-xs text-tn-fg-dim mb-6">stack</p>
+				<ul class="flex flex-col gap-3">
+					{stack.map(item => (
+						<li class="text-sm text-tn-fg-dim">
+							<span class="text-tn-fg-dim">→ </span>{item}
+						</li>
+					))}
+				</ul>
 			</div>
 		</main>
 	</body>
