@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&amp;display=swap');
+    </style>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="630" fill="#1a1b2e"/>
+
+  <!-- Inset border -->
+  <rect x="48" y="48" width="1104" height="534" fill="none" stroke="#414868" stroke-width="1" rx="2"/>
+
+  <!-- Corner markers -->
+  <rect x="44" y="44" width="8" height="8" fill="#1a1b2e" stroke="#414868" stroke-width="1"/>
+  <rect x="1148" y="44" width="8" height="8" fill="#1a1b2e" stroke="#414868" stroke-width="1"/>
+  <rect x="44" y="578" width="8" height="8" fill="#1a1b2e" stroke="#414868" stroke-width="1"/>
+  <rect x="1148" y="578" width="8" height="8" fill="#1a1b2e" stroke="#414868" stroke-width="1"/>
+
+  <!-- Main title -->
+  <text x="96" y="284" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="80" font-weight="700" fill="#c0caf5" letter-spacing="-2">tony.sanjaya</text>
+
+  <!-- Subtitle -->
+  <text x="97" y="340" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="26" font-weight="400" fill="#565f89">web developer.</text>
+
+  <!-- Divider -->
+  <line x1="96" y1="378" x2="1104" y2="378" stroke="#24283b" stroke-width="1"/>
+
+  <!-- Stack label -->
+  <text x="96" y="418" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="13" font-weight="400" fill="#414868" letter-spacing="2">STACK</text>
+
+  <!-- Stack — one line -->
+  <text y="460" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="20" font-weight="400">
+    <tspan x="96" fill="#565f89">→ </tspan><tspan fill="#7aa2f7">astro</tspan>
+    <tspan dx="28" fill="#565f89">→ </tspan><tspan fill="#7aa2f7">laravel</tspan>
+    <tspan dx="28" fill="#565f89">→ </tspan><tspan fill="#7aa2f7">react</tspan>
+    <tspan dx="28" fill="#565f89">→ </tspan><tspan fill="#7aa2f7">tailwind</tspan>
+    <tspan dx="28" fill="#565f89">→ </tspan><tspan fill="#7aa2f7">wordpress</tspan>
+  </text>
+
+  <!-- URL bottom right -->
+  <text x="1104" y="562" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="16" font-weight="400" fill="#414868" text-anchor="end">tony.sanjaya.info</text>
+
+</svg>
