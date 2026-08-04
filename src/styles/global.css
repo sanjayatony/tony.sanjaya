@@ -1,17 +1,17 @@
 @import "tailwindcss";
 
 @theme {
-  /* Tokyo Night palette */
-  --color-tn-bg:       #1a1b2e;
-  --color-tn-bg-alt:   #24283b;
-  --color-tn-border:   #414868;
-  --color-tn-fg:       #c0caf5;
-  --color-tn-fg-dim:   #565f89;
-  --color-tn-blue:     #7aa2f7;
-  --color-tn-blue-dim: #3d59a1;
-  --color-tn-purple:   #bb9af7;
-  --color-tn-cyan:     #7dcfff;
-  --color-tn-green:    #9ece6a;
+  /* Tokyo Night Day palette */
+  --color-tn-bg:       #e1e2e7;
+  --color-tn-bg-alt:   #e9e9ed;
+  --color-tn-border:   #c0caf5;
+  --color-tn-fg:       #3760bf;
+  --color-tn-fg-dim:   #848cb5;
+  --color-tn-blue:     #2e7de9;
+  --color-tn-blue-dim: #8990b3;
+  --color-tn-purple:   #7847bd;
+  --color-tn-cyan:     #007197;
+  --color-tn-green:    #587539;
 
   --font-mono:    var(--font-jetbrains-mono), ui-monospace, monospace;
   --font-blog:    var(--font-ibm-plex-mono), ui-monospace, monospace;
